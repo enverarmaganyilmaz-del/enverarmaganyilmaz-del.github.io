@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgeKit for Flutter | Waitlist</title>
+<meta name="description" content="A planned Flutter kit for the US App Store Accountability Acts: age signal flows, parental consent states and state rule updates. Join the waitlist.">
+<meta property="og:title" content="AgeKit for Flutter (waitlist)">
+<meta property="og:description" content="Age signal and parental consent flows for Flutter apps, kept up to date with state laws.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  /* Same visual system as ReviewKit; the rules table lists each state law and its date. */
+  :root {
+    --paper: #F3F6F4; --sheet: #FFFFFF; --ink: #10231F; --muted: #52665F; --line: #CCD8D2;
+    --teal: #0B6E60; --teal-soft: #D9EFE9; --red: #B3362B; --red-soft: #F8E0DC;
+    --display: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+    --body: 'Instrument Sans', 'Segoe UI', system-ui, sans-serif;
+    --mono: 'IBM Plex Mono', Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #0E1816; --sheet: #15231F; --ink: #E9F2EE; --muted: #9EB2AA; --line: #2B3F39;
+      --teal: #5FD3BE; --teal-soft: #173B34; --red: #FF9B8E; --red-soft: #40211D; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.55; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding-inline: 20px; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding-block: 20px; }
+  .brand { font-family: var(--display); font-weight: 700; font-size: 20px; }
+  .pill { font-family: var(--mono); font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 40px; align-items: center; padding-block: 36px 56px; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: clamp(38px, 6vw, 62px); line-height: 1.02; margin: 0 0 18px; text-wrap: balance; }
+  h2 { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 4vw, 36px); line-height: 1.1; margin: 0 0 10px; text-wrap: balance; }
+  .lead { color: var(--muted); font-size: 19px; max-width: 54ch; margin: 0 0 24px; }
+  .cta { display: inline-block; background: var(--teal); color: var(--paper); font-weight: 600; text-decoration: none; border-radius: 8px; padding: 13px 20px; }
+  .small { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+  .log { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px; font-family: var(--mono); font-size: 13.5px; }
+  .log div { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding-block: 9px; border-bottom: 1px solid var(--line); }
+  .log div:last-child { border-bottom: 0; }
+  .code { color: var(--red); }
+  section { padding-block: 44px; border-top: 1px solid var(--line); }
+  .sub { color: var(--muted); max-width: 60ch; margin: 0 0 24px; }
+  .pairs { display: grid; gap: 10px; }
+  .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .pair b { font-weight: 600; display: block; }
+  .tag { font-family: var(--mono); font-size: 12px; color: var(--muted); display: block; margin-bottom: 2px; }
+  ul.list { columns: 2; column-gap: 32px; padding-left: 20px; margin: 0; }
+  ul.list li { break-inside: avoid; margin-bottom: 8px; }
+  .offer { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: center; background: var(--teal-soft); border-radius: 12px; padding: 24px; }
+  .price { font-family: var(--display); font-weight: 700; font-size: 44px; line-height: 1; }
+  footer { color: var(--muted); font-size: 14px; padding-block: 28px 44px; border-top: 1px solid var(--line); }
+  a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+  @media (max-width: 760px) {
+    .hero, .offer { grid-template-columns: minmax(0, 1fr); }
+    .pair { grid-template-columns: minmax(0, 1fr); }
+    ul.list { columns: 1; }
+  }
+</style>
+<body>
+<div class="wrap">
+  <nav>
+    <span class="brand">AgeKit for Flutter</span>
+    <span class="pill">Waitlist</span>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>US app store age laws, handled in your Flutter app</h1>
+      <p class="lead">Several US states now require apps to read the store's age signal and respect parental consent. AgeKit will give you the screens, states and store answers for that, and keep them updated as the rules change.</p>
+      <a class="cta" href="https://forms.gle/49JBJe3DVzrk87YN6">Join the waitlist</a>
+      <p class="small">Free to join. No payment now. You get one email when it is ready, with a launch discount.</p>
+    </div>
+    <aside class="log" aria-label="State laws and effective dates">
+      <div><span class="code">Texas</span><span>SB 2420, in effect while a court challenge continues</span></div>
+      <div><span class="code">Alabama</span><span>Takes effect 1 January 2027</span></div>
+      <div><span class="code">Utah</span><span>Developer duties start 6 May 2027</span></div>
+      <div><span class="code">Louisiana</span><span>Act 185, starts 1 July 2027</span></div>
+    </aside>
+  </header>
+
+  <section>
+    <h2>Reading the signal is the easy part</h2>
+    <p class="sub">Free plugins such as <a href="https://pub.dev/packages/age_range_signals">age_range_signals</a> already connect Flutter to Apple's Declared Age Range API and Google Play Age Signals. AgeKit is planned to build on them and cover what comes after the signal.</p>
+    <div class="pairs">
+      <div class="pair"><div><span class="tag">Question</span><b>What does the app show to a minor, an adult, or an unknown age?</b></div><div><span class="tag">Planned in AgeKit</span><b>Ready Flutter screens for each age category</b></div></div>
+      <div class="pair"><div><span class="tag">Question</span><b>What happens while parental consent is pending, denied or revoked?</b></div><div><span class="tag">Planned in AgeKit</span><b>A consent state machine with tested transitions</b></div></div>
+      <div class="pair"><div><span class="tag">Question</span><b>When do you have to ask for consent again?</b></div><div><span class="tag">Planned in AgeKit</span><b>Re-consent checks for significant app changes</b></div></div>
+      <div class="pair"><div><span class="tag">Question</span><b>Which rules apply in which state, and from when?</b></div><div><span class="tag">Planned in AgeKit</span><b>A state rules table, updated during the licence year</b></div></div>
+      <div class="pair"><div><span class="tag">Question</span><b>What do you tell App Review and the age rating form?</b></div><div><span class="tag">Planned in AgeKit</span><b>Review notes and age rating answer templates</b></div></div>
+    </div>
+  </section>
+
+  <section id="waitlist">
+    <div class="offer">
+      <div>
+        <h2>Planned: yearly licence</h2>
+        <p class="sub" style="margin:0">Flutter source code, screens and templates, plus updates when state rules change. The waitlist helps decide whether it gets built.</p>
+        <p class="small">This is a developer tool, not legal advice. Check the laws that apply to your app with a lawyer.</p>
+      </div>
+      <div>
+        <div class="price">$99<span style="font-size:18px">/year</span></div>
+        <a class="cta" href="https://forms.gle/49JBJe3DVzrk87YN6" style="margin-top:12px">Join the waitlist</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>AgeKit is an independent project by the maker of <a href="../reviewkit/">ReviewKit</a>. Not affiliated with Apple, Google or Flutter. Contact: enverarmaganyilmaz@gmail.com</footer>
+</div>
+</body>
+</html>
